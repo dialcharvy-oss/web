@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Cafe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Global Header & Navigation -->
+    <header>
+        <div class="logo">
+            <h1>Happy Cafe</h1>
+        </div>
+        <button class="hamburger-toggle" id="hamburgerBtn" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <nav id="navMenu">
+            <ul>
+                <li><a href="#brand-tagline">Home</a></li>
+                <li><a href="#about-us">About Us</a></li>
+                <li><a href="#menu-pricing">Menu & Pricing</a></li>
+                <li><a href="#space-events">Space & Events</a></li>
+                <li><a href="#transport-hours">Transport & Hours</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Section 1: Brand Tagline -->
+        <section id="brand-tagline" class="hero-section">
+            <div class="hero-content">
+                <h1>Happy Cafe</h1>
+                <p class="tagline">Happy Cafe, Every Cup Brings Happiness</p>
+                <div class="brand-profile-meta">
+                    <p><strong>Business type:</strong> Coffee Shop</p>
+                    <p><strong>Target customers:</strong> everyone</p>
+                </div>
+            </div>
+            <div class="hero-image">
+                <figure class="photo-card">
+                    <img src="images/hero.png" alt="Freshly poured latte art coffee cup on a rustic wooden table in warm morning sunlight" width="1280" height="720" loading="lazy">
+                    <figcaption>AI-generated illustration</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- Section 2: About Us -->
+        <section id="about-us">
+            <h2>About Us</h2>
+            <div class="about-content">
+                <div class="story-block">
+                    <h3>Brand story</h3>
+                    <p>Happy Cafe was created to bring happiness to everyone through delicious coffee, refreshing drinks, and tasty snacks, We believe that a simple cup of coffee can make someones day better. Our cafe is cozy and friendly place where people can relax, study work, and spend time with friends and family. At Happy Cafe, every cup is made with love and care.</p>
+                </div>
+                <div class="commitments-block">
+                    <h3>Features & commitments</h3>
+                    <p>We offer delicious drinks, tasty snacks, and a cozy place We promise fresh products, friendly service, and affordable prices for everyone.</p>
+                </div>
+                <div class="about-gallery">
+                    <figure class="photo-card">
+                        <img src="images/interior.png" alt="Cozy cafe interior with warm wooden tables and sunlight streaming through large windows" width="1280" height="720" loading="lazy">
+                        <figcaption>AI-generated illustration</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Menu & Pricing -->
+        <section id="menu-pricing">
+            <h2>Menu & Pricing</h2>
+
+            <div class="menu-featured-photo">
+                <figure class="photo-card">
+                    <img src="images/pastries.png" alt="Freshly baked croissant and blueberry cheesecake served with a hot cup of coffee" width="1280" height="720" loading="lazy">
+                    <figcaption>AI-generated illustration</figcaption>
+                </figure>
+            </div>
+
+            <!-- Category: Hot Coffee -->
+            <div class="menu-category">
+                <h3>Hot Coffee</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Item</th>
+                            <th>Price</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Espresso</td><td>NT0</td></tr>
+                        <tr><td>Americano</td><td>NT0</td></tr>
+                        <tr><td>Cappuccino</td><td>NT00</td></tr>
+                        <tr><td>Café Latte</td><td>NT10</td></tr>
+                        <tr><td>Flat White</td><td>NT10</td></tr>
+                        <tr><td>Mocha</td><td>NT20</td></tr>
+                        <tr><td>Caramel Macchiato</td><td>NT30</td></tr>
+                        <tr><td>Hot Chocolate</td><td>NT00</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Category: Iced Coffee -->
+            <div class="menu-category">
+                <h3>Iced Coffee</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Item</th>
+                            <th>Price</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Iced Americano</td><td>NT0</td></tr>
+                        <tr><td>Iced Latte</td><td>NT20</td></tr>
+                        <tr><td>Iced Mocha</td><td>NT30</td></tr>
+                        <tr><td>Iced Caramel Latte</td><td>NT40</td></tr>
+                        <tr><td>Cold Brew</td><td>NT30</td></tr>
+                        <tr><td>Vietnamese Coffee</td><td>NT20</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Category: Tea and Other Drinks -->
+            <div class="menu-category">
+                <h3>Tea and Other Drinks</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Item</th>
+                            <th>Price</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>English Breakfast Tea</td><td>NT0</td></tr>
+                        <tr><td>Earl Grey Tea</td><td>NT0</td></tr>
+                        <tr><td>Matcha Latte</td><td>NT30</td></tr>
+                        <tr><td>Thai Milk Tea</td><td>NT00</td></tr>
+                        <tr><td>Lemon Tea</td><td>NT0</td></tr>
+                        <tr><td>Strawberry Smoothie</td><td>NT40</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Category: Cakes and Snacks -->
+            <div class="menu-category">
+                <h3>Cakes and Snacks</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Item</th>
+                            <th>Price</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Croissant</td><td>NT5</td></tr>
+                        <tr><td>Chocolate Muffin</td><td>NT0</td></tr>
+                        <tr><td>Blueberry Cheesecake</td><td>NT30</td></tr>
+                        <tr><td>Chocolate Cake</td><td>NT20</td></tr>
+                        <tr><td>Tiramisu</td><td>NT40</td></tr>
+                        <tr><td>Club Sandwich</td><td>NT60</td></tr>
+                        <tr><td>French Fries</td><td>NT0</td></tr>
+                        <tr><td>Chicken Panini</td><td>NT70</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Section 4: Space & Events -->
+        <section id="space-events">
+            <h2>Space & Events</h2>
+
+            <div class="space-features">
+                <h3>Space Features & Rules</h3>
+                <ul>
+                    <li><strong>Free Wi-Fi</strong> – A convenient space for studying, working, and browsing.</li>
+                    <li><strong>Cozy Atmosphere</strong> – Comfortable seating, warm lighting, and relaxing music.</li>
+                    <li><strong>Study & Work Area</strong> – Tables and power outlets for students and remote workers.</li>
+                    <li><strong>Specialty Coffee</strong> – Freshly brewed coffee, lattes, cappuccinos, and seasonal drinks.</li>
+                    <li><strong>Snacks & Desserts</strong> – Cakes, pastries, sandwiches, and other light meals.</li>
+                    <li><strong>Photo-Friendly Space</strong> – Stylish interiors and attractive corners for taking pictures.</li>
+                    <li><strong>Pet-Friendly Area</strong> – A welcoming space for customers with pets, where permitted.</li>
+                </ul>
+            </div>
+
+            <div class="space-gallery">
+                <figure class="photo-card">
+                    <img src="images/space.png" alt="Quiet study corner in a cafe with a laptop, open notebook, and steaming coffee cup near a sunlit window" width="1280" height="720" loading="lazy">
+                    <figcaption>AI-generated illustration</figcaption>
+                </figure>
+            </div>
+
+            <div class="events-overview">
+                <h3>Events</h3>
+                <ul>
+                    <li><strong>Coffee Tasting</strong> – Explore different coffee beans, flavors, and brewing methods.</li>
+                    <li><strong>Latte Art Workshop</strong> – Learn how to create beautiful designs on coffee.</li>
+                    <li><strong>Open Mic Night</strong> – Enjoy live music, singing, and poetry.</li>
+                    <li><strong>Acoustic Music Sessions</strong> – Relax with live performances from local artists.</li>
+                    <li><strong>Book Club Meetings</strong> – Share books and discuss favorite stories over coffee.</li>
+                    <li><strong>Art & Craft Workshops</strong> – Join creative activities such as painting and handmade crafts.</li>
+                    <li><strong>Student Promo Days</strong> – Enjoy special discounts for students.</li>
+                    <li><strong>Seasonal Drink Launches</strong> – Try new drinks during holidays and special occasions.</li>
+                </ul>
+            </div>
+
+            <div class="events-schedules">
+                <h3>Sample Weekly Events Schedule</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Day</th>
+                            <th>Event</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Monday</td><td>Student Discount Day</td></tr>
+                        <tr><td>Wednesday</td><td>Coffee Tasting</td></tr>
+                        <tr><td>Friday</td><td>Acoustic Music Night</td></tr>
+                        <tr><td>Saturday</td><td>Latte Art Workshop</td></tr>
+                        <tr><td>Sunday</td><td>Book Club Gathering</td></tr>
+                    </tbody>
+                </table>
+                <p class="disclaimer">These are suggested features and events for a coffee shop. You can adjust them to match your budget, space, and target customers.</p>
+
+                <h3>Regular Coffee Shop Events</h3>
+                <ul>
+                    <li><strong>Monday – Student Discount Day:</strong> Special discounts on selected drinks for students.</li>
+                    <li><strong>Tuesday – Coffee Tasting:</strong> Sample different coffee beans and discover new flavors.</li>
+                    <li><strong>Wednesday – Board Game Night:</strong> Enjoy board games with friends and other customers.</li>
+                    <li><strong>Thursday – Book Club:</strong> Read, share, and discuss favorite books over coffee.</li>
+                    <li><strong>Friday – Acoustic Music Night:</strong> Relax with live music from local performers.</li>
+                    <li><strong>Saturday – Latte Art Workshop:</strong> Learn how to create beautiful designs in coffee.</li>
+                    <li><strong>Sunday – Creative Workshop:</strong> Join painting, drawing, or DIY craft activities.</li>
+                </ul>
+
+                <h3>Monthly Special Events</h3>
+                <ul>
+                    <li><strong>First Week:</strong> New seasonal drink launch.</li>
+                    <li><strong>Second Week:</strong> Coffee brewing demonstration.</li>
+                    <li><strong>Third Week:</strong> Open mic night for singing, poetry, and performances.</li>
+                    <li><strong>Last Week:</strong> Community meetup and social networking.</li>
+                </ul>
+                <p class="summary-note">These recurring events help attract regular customers, build a café community, and create a welcoming atmosphere throughout the week.</p>
+            </div>
+        </section>
+
+        <!-- Section 5: Transport & Hours -->
+        <section id="transport-hours">
+            <h2>Transport & Hours</h2>
+
+            <div class="location-info">
+                <p><strong>Address:</strong> [Your Coffee Shop Address]</p>
+                <p><strong>Public Transportation:</strong> Easily accessible by bus or train.</p>
+                <p><strong>Parking:</strong> Parking spaces available nearby.</p>
+                <p><strong>Opening Hours:</strong> Monday–Sunday, 9:00 AM–9:00 PM.</p>
+            </div>
+
+            <div class="transport-media">
+                <div class="map-placeholder">
+                    <div class="map-placeholder-content">
+                        <span class="map-icon">📍</span>
+                        <p><strong>Map Placeholder</strong></p>
+                        <p>Location map will be displayed here once the physical address is confirmed.</p>
+                        <span class="address-preview">[Your Coffee Shop Address]</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-info">
+                <h3>Get in Touch</h3>
+                <p><strong>Phone:</strong> 0903454768</p>
+                <p><strong>Email:</strong> dialcharvy@gmail.com</p>
+                <p><strong>Instagram:</strong> @charvv26</p>
+                <p><strong>Facebook:</strong> Your Coffee Shop</p>
+            </div>
+
+            <div class="callout-box">
+                <h3>Visit Us for a Cup of Happiness! ☕</h3>
+                <p>Enjoy freshly brewed coffee, delicious desserts, and a cozy atmosphere.</p>
+            </div>
+        </section>
+
+        <!-- Section 6: FAQ -->
+        <section id="faq">
+            <h2>FAQ</h2>
+            <p class="section-intro">Frequently Asked Questions (FAQ)</p>
+            <p class="faq-description">Here is an English FAQ section for your coffee shop website, with questions and answers suitable for an FAQ accordion.</p>
+
+            <div class="faq-accordion">
+                <div class="faq-item">
+                    <h4 class="faq-question">What are your opening hours?</h4>
+                    <div class="faq-answer">
+                        <p>Monday–Sunday, 9:00 AM–9:00 PM.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <h4 class="faq-question">Do you offer free Wi-Fi?</h4>
+                    <div class="faq-answer">
+                        <p>Yes! We offer free Wi-Fi for studying, working, and browsing.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <h4 class="faq-question">Can I study or work at your coffee shop?</h4>
+                    <div class="faq-answer">
+                        <p>Absolutely. We have a dedicated Study & Work Area equipped with comfortable tables and power outlets.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <h4 class="faq-question">Do you offer takeaway drinks?</h4>
+                    <div class="faq-answer">
+                        <p>Yes, all our coffee, tea, smoothies, and snacks are available for takeaway.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <h4 class="faq-question">Are pets allowed?</h4>
+                    <div class="faq-answer">
+                        <p>Yes! Happy Cafe features a Pet-Friendly Area for customers visiting with pets.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <h4 class="faq-question">Do you have vegetarian options?</h4>
+                    <div class="faq-answer">
+                        <p>We offer a selection of pastries, cakes, croissants, and beverages suitable for vegetarians.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <h4 class="faq-question">Do I need to book a seat in advance?</h4>
+                    <div class="faq-answer">
+                        <p>Walk-ins are always welcome! For special workshops or group events, feel free to contact us via phone or social media.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <h4 class="faq-question">What events do you organize?</h4>
+                    <div class="faq-answer">
+                        <p>We host Coffee Tastings, Latte Art Workshops, Open Mic Nights, Acoustic Music Sessions, Book Clubs, and Art & Craft Workshops throughout the week.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Global Footer -->
+    <footer>
+        <p>© 2026 Your Coffee Shop. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
